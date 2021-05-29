@@ -2,7 +2,11 @@ Yo como cliente envío la solicitud de conexión al servidor.
 
 Yo como cliente envío la información del usuario al servidor para registrar.
 
+Yo como cliente recibo el estado del registro desde el servidor.
+
 Yo como cliente envío la información del usuario al servidor para iniciar sesión.
+
+Yo como cliente recibo el estado del inicio de sesión desde el servidor.
 
 Yo como cliente selecciono una imagen de los archivos locales.
 
