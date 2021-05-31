@@ -22,7 +22,7 @@ Al registrar un usuario se devolverá a la ventana principal, en la cual se pued
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/LogInItem.JPG)
 
-Al seleccionar inicio sesión, aparecerá una ventana en la cual ingresar los datos e ingresar.
+Al seleccionar iniciar sesión, aparecerá una ventana en la cual ingresar los datos e ingresar.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/LogInUser.png)
 
