@@ -1,2 +1,2 @@
 La primer ventana solicita el ingreso de la IP del servidor.
-![](https://github.com/unicorn.png)
+file:///C:/Users/Isabel/Desktop/ImagenesProyecto/1%20ventana.JPG
