@@ -1,16 +1,20 @@
-La primer ventana solicita el ingreso de la IP del servidor.
+La primer ventana se solicita el ingreso de la IP del servidor.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/windowIP.JPG)
 
-Al seleccionar aceptar, lo llevará a la ventana principal.
+Al seleccionar aceptar, se abre la ventana principal.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/MainWindow.JPG)
 
-En al ventana principal, tenemos el menú de usuario, en el que se permite registrar.
+En la ventana principal, se tiene el menú de usuario.
+
+![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/UserManu.png)
+
+En esta se permite registrar.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/CheckInItem.JPG)
 
-Al seleccionar registrarse, aparecerá una ventana en la cual ingresar los datos y registrarse.
+Al seleccionar registrarse, aparecerá una ventana en la cual se debe ingresar los datos y registrarse.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/CheckInUser.png)
 
