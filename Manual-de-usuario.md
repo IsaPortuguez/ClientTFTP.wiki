@@ -44,7 +44,7 @@ En esta ventana se pueden enviar imágenes al servidor, las cuales se guardaran 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/UploadItem.JPG)
 
 Al presionar el botón subir, se abrirá una ventana en la que se debe buscar y seleccionar la imagen deseada.
-Después de seleccionarla se debe presionar aceptar.
+Después de seleccionarla se debe presionar abrir.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/UploadImage.png)
 
@@ -58,5 +58,6 @@ Se debe presionar el botón bajar para solicitar la imagen de la carpeta del usu
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/DownloadItem.JPG)
 
 Al presionar el botón bajar, se mostrará una ventana en la que se debe seleccionar donde guardar la imagen.
+Después de seleccionar la ruta se debe presionar abrir.
 
 ![](https://github.com/IsaPortuguez/ClientTFTP/blob/main/assets/DowloadImage.png)
